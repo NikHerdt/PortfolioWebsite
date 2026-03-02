@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SensoryScape | Nikhil Herdt</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <a href="index.html" class="nav-logo">Nikhil Herdt</a>
+      <ul class="nav-links">
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#projects">Projects</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main class="project-page">
+    <div class="project-page-inner">
+      <a href="index.html#projects" class="project-back-link">Back to projects</a>
+
+      <h1 class="project-page-title">SensoryScape</h1>
+
+      <div class="project-page-content">
+        <p class="project-lead">Research Developer at University of Iowa Hospitals & Clinics. AI-driven assistive technology that helps vision-impaired patients navigate open, dynamic spaces using real-time guidance and alerts delivered through consumer devices.</p>
+
+        <h2>Problem</h2>
+        <p>Vision-impaired patients face significant challenges in open, dynamic environments: obstacles move, layouts change, and traditional aids do not provide real-time, context-aware feedback. The goal of this research is to deliver spatial awareness and navigation support through modalities that work in active, everyday settings—audio and haptics—using devices people already own or can wear.</p>
+
+        <h2>System</h2>
+        <p>I built a navigation system that combines <strong>LiDAR</strong> and <strong>computer vision</strong> to perceive the environment, then converts that spatial data into real-time audio and haptic feedback that users can act on while moving. The system integrates <strong>iPhone</strong>, <strong>Apple Watch</strong>, <strong>AirPods</strong>, <strong>Arduino</strong>, and <strong>Raspberry Pi</strong> into a single pipeline, which required solving latency, synchronization, and interoperability issues across consumer and embedded hardware. Sensor fusion and real-time processing are used to make obstacle detection more reliable in dynamic indoor environments where people and objects move.</p>
+
+        <h2>Research role</h2>
+        <p>As Research Developer, I work directly with clinicians and researchers to turn patient safety, usability, and deployment constraints into concrete system requirements and engineering decisions. That includes choosing which sensors and devices to use, how to prioritize and present information (e.g., spatial audio vs. haptics), and how to evaluate the system with users in realistic settings.</p>
+
+        <h2>Gallery</h2>
+        <div class="project-gallery">
+          <img src="assets/SensoryScape/iPhone%20Spatial%20Audio%20Engine-2026-03-01-191451%20copy.png" alt="SensoryScape spatial audio engine interface">
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
