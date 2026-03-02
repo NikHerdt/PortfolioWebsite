@@ -372,6 +372,11 @@ h1, h2, h3 {
   background: var(--bg-card);
 }
 
+.project-card-thumb-contain {
+  object-fit: contain;
+  background: var(--bg-card);
+}
+
 @media (max-width: 35rem) {
   .project-card-with-img {
     flex-direction: column;
@@ -387,6 +392,10 @@ h1, h2, h3 {
 
   .project-card-thumb-wide {
     height: 6rem;
+    object-fit: contain;
+  }
+
+  .project-card-thumb-contain {
     object-fit: contain;
   }
 }
@@ -532,7 +541,8 @@ h1, h2, h3 {
   max-width: 36rem;
 }
 
-.project-gallery img {
+.project-gallery img,
+.project-gallery video {
   max-width: 100%;
   width: 100%;
   height: auto;
