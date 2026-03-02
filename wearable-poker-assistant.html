@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wearable Poker Assistant | Nikhil Herdt</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <a href="index.html" class="nav-logo">Nikhil Herdt</a>
+      <ul class="nav-links">
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#projects">Projects</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main class="project-page">
+    <div class="project-page-inner">
+      <a href="index.html#projects" class="project-back-link">Back to projects</a>
+
+      <h1 class="project-page-title">Wearable Poker Assistant</h1>
+
+      <div class="project-page-content">
+        <p class="project-lead">A wearable AI system that helps new poker players learn the game in real time using a Raspberry Pi, camera-based object detection, and an LLM backend, with strategy guidance and explanations delivered through a mobile app.</p>
+
+        <h2>Overview</h2>
+        <p>The system runs on a Raspberry Pi worn by the player. A camera captures the table view and feeds it into an object-detection pipeline to identify cards, positions, and game state. That information is sent to an LLM backend, which generates real-time strategy advice, hand explanations, and teaching tips. The player receives the guidance through a companion mobile app, so they can learn while playing without leaving the table.</p>
+
+        <h2>Tech stack</h2>
+        <p>Raspberry Pi for the wearable unit, camera-based object detection for card and table recognition, an LLM service for strategy and explanation generation, and a mobile app for audio and visual feedback. The pipeline is designed for low latency so feedback stays relevant during live play.</p>
+
+        <h2>Demo</h2>
+        <div class="project-media">
+          <video class="project-video" controls preload="metadata" poster="">
+            <source src="assets/PokerGlasses/video.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+
+        <h2>Gallery</h2>
+        <div class="project-gallery">
+          <img src="assets/PokerGlasses/Picture2.png" alt="Wearable Poker Assistant in use or mobile app">
+          <img src="assets/PokerGlasses/Picture1.jpg" alt="Wearable Poker Assistant device or setup">
+        </div>
+
+        <h2>Source</h2>
+        <p><a href="https://github.com/orgs/IoTSpring2025/repositories" target="_blank" rel="noopener">GitHub: IoTSpring2025 repositories</a></p>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

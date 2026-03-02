@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nikhil Herdt | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#home" class="nav-logo">Home</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <div class="hero-text">
+          <p class="hero-greeting">Hi, I'm</p>
+          <h1 class="hero-name">Nikhil Herdt</h1>
+          <p class="hero-tagline">Graduate Computer Engineering Student</p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">View work</a>
+            <a href="#contact" class="btn btn-secondary">Get in touch</a>
+          </div>
+        </div>
+        <img class="hero-photo" src="assets/2025_10_17_Nikhil_Herdt_002-full copy.jpg" alt="Nikhil Herdt">
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="container">
+        <h2 class="section-title">About</h2>
+        <div class="about-grid">
+          <div class="about-content">
+            <p>I'm a graduate student in Electrical & Computer Engineering at the University of Iowa (B.S. Biomedical Engineering, 2025). I focus on AI, computer vision, and real-time systems, and I like taking projects from problem framing through to deployed products.</p>
+            <p>I co-founded Casmium, where we built an AI-powered analytics platform for youth sports and shipped Velo Tracker, a mobile product that measures baseball throw velocity using on-device computer vision. I also work as a Research Developer at UI Hospitals & Clinics, building LiDAR- and vision-based assistive tech for visually impaired patients.</p>
+            <p>I'm at my best when translating user needs and research constraints into clear system design and implementation, and I'm always digging into new tools and problem domains.</p>
+          </div>
+          <div class="about-skills">
+            <h3>Skills & tools</h3>
+            <ul class="skill-tags">
+              <li>Python</li>
+              <li>Swift</li>
+              <li>JavaScript</li>
+              <li>Computer Vision</li>
+              <li>Machine Learning</li>
+              <li>iOS Development</li>
+              <li>Embedded Systems</li>
+              <li>Cloud / APIs</li>
+              <li>LLM Integration</li>
+              <li>Technical Strategy</li>
+              <li>Stakeholder Communication</li>
+              <li>Problem Framing</li>
+              <li>Agile & Prototyping</li>
+              <li>Data Pipelines</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="projects">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <ul class="project-list">
+          <li class="project-card project-card-with-img">
+            <div class="project-info">
+              <h3>Casmium</h3>
+              <p>Next-gen analytics platform for youth sports. Digitized data collection via mobile devices, cloud-based performance analysis, and insights for coaches. Includes Velo Tracker, a standalone mobile product that measures baseball throw velocity using on-device computer vision and a smartphone camera.</p>
+              <div class="project-links">
+                <a href="https://casmium.com" target="_blank" rel="noopener">Website</a>
+              </div>
+            </div>
+            <img class="project-card-thumb project-card-thumb-wide" src="assets/Casmium/playstore-feature.png" alt="Casmium">
+          </li>
+          <li class="project-card project-card-with-img">
+            <div class="project-info">
+              <h3>Wearable Poker Assistant</h3>
+              <p>Wearable AI system built with Raspberry Pi, camera-based object detection, and an LLM backend to teach new poker players, with real-time strategy guidance and explanations delivered through a mobile app.</p>
+              <div class="project-links">
+                <a href="wearable-poker-assistant.html">View project</a>
+                <a href="https://github.com/orgs/IoTSpring2025/repositories" target="_blank" rel="noopener">Source</a>
+              </div>
+            </div>
+            <img class="project-card-thumb" src="assets/PokerGlasses/Picture1.jpg" alt="Wearable Poker Assistant">
+          </li>
+          <li class="project-card project-card-with-img">
+            <div class="project-info">
+              <h3>Ultrasound Imaging Denoising AI</h3>
+              <p>Deep learning model trained to reduce noise in ultrasound images from machine or patient variability, improving diagnostic clarity while preserving critical biological structures.</p>
+              <div class="project-links">
+                <a href="ultrasound-imaging-denoising.html">View project</a>
+                <a href="https://github.com/NikHerdt/ImageResolutionEnhancement" target="_blank" rel="noopener">Source</a>
+              </div>
+            </div>
+            <img class="project-card-thumb" src="assets/Ultrasound/Picture1.png" alt="Ultrasound Imaging Denoising AI">
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
+        <p class="contact-intro">I'm open to new opportunities and conversations. Say hello.</p>
+        <ul class="contact-links">
+          <li><a href="mailto:herdtnikhil@gmail.com">herdtnikhil@gmail.com</a></li>
+          <li><a href="tel:+14077731272">(407) 773-1272</a></li>
+          <li><a href="https://linkedin.com/in/nikhil-herdt" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://github.com/nikhilherdt" target="_blank" rel="noopener">GitHub</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Nikhil Herdt. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
