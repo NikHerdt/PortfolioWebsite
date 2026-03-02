@@ -36,3 +36,16 @@ Then visit `http://localhost:8000`.
 ## Deploy
 
 Upload the project folder to any static host (e.g. GitHub Pages, Netlify, Vercel). Point the host at this directory; no build step is required.
+
+### GitHub Pages (after enabling)
+
+1. **Source** In the repo: **Settings > Pages**. Under "Build and deployment", set **Source** to "Deploy from a branch". Set **Branch** to `main` (or your default branch) and **Folder** to `/ (root)`. Save.
+
+2. **Wait** GitHub builds and publishes. In a minute or two the site will be at:
+   - **Project site:** `https://<your-github-username>.github.io/PortfolioWebsite/`
+   - (If this repo is your username/username.github.io repo, the URL is `https://<username>.github.io/`.)
+
+3. **Custom domain** To use your Squarespace domain: In **Settings > Pages**, under "Custom domain", enter your domain (e.g. `yourdomain.com`) and Save. Then in Squarespace go to **Settings > Domains**, select the domain, and set DNS:
+   - **A records** to GitHub's IPs: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
+   - **CNAME** for `www` to `<your-github-username>.github.io`
+   - Wait for DNS to propagate (minutes to 48 hours).
