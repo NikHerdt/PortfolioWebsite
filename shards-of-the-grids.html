@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shards of the Grids | Nikhil Herdt</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <a href="index.html" class="nav-logo">Nikhil Herdt</a>
+      <ul class="nav-links">
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#projects">Projects</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main class="project-page">
+    <div class="project-page-inner">
+      <a href="index.html#projects" class="project-back-link">Back to projects</a>
+
+      <h1 class="project-page-title">Shards of the Grids</h1>
+
+      <div class="project-page-content">
+        <p class="project-lead">Final project for Software Engineering Languages and Tools (SELT). A large, team-built multiplayer adventure game (Grid Quest) developed in Ruby on Rails, with a strong focus on Agile software development, sprint-based delivery, and collaborative teamwork across the full stack.</p>
+
+        <h2>Project background</h2>
+        <p>This was a substantial course project designed to mirror real-world product development. Our team followed <strong>Agile principles</strong>: we broke work into sprints, held regular standups and retrospectives, and prioritized features in a backlog. The scope—multiplayer worlds, quests, mini-games, social features, and integrations—required clear ownership, coordination, and constant communication. Learning to ship incrementally, integrate code from multiple contributors, and balance technical debt with new features was as important as the tech stack itself.</p>
+
+        <h2>What we built</h2>
+        <p>Shards of the Grid is a web-based, grid-based multiplayer game where players explore worlds, complete AI-generated quests, play mini-games like Blackjack, manage inventory and shops, and interact with friends via real-time chat. The stack includes <strong>Ruby on Rails 7</strong>, <strong>PostgreSQL</strong>, background jobs with GoodJob, and integrations with OpenAI for quest generation and SendGrid for email. Testing used RSpec and Cucumber; we used RuboCop for style and SimpleCov for coverage. Building this end-to-end as a team reinforced how Agile and teamwork scale when the codebase and feature set grow.</p>
+
+        <h2>Demo</h2>
+        <div class="project-media">
+          <video class="project-video" controls preload="metadata" poster="assets/SELT/Screenshot%202026-03-02%20at%202.06.59%E2%80%AFPM.png">
+            <source src="assets/SELT/demovideo.mp4" type="video/mp4">
+            <source src="assets/SELT/demovideo.mov" type="video/quicktime">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+
+        <h2>Gallery</h2>
+        <div class="project-gallery">
+          <img src="assets/SELT/Screenshot%202026-03-02%20at%202.06.59%E2%80%AFPM.png" alt="Shards of the Grids game interface">
+        </div>
+
+        <h2>Source</h2>
+        <p><a href="https://github.com/NikHerdt/projectdirectory-selt_2024_team_002" target="_blank" rel="noopener">GitHub: NikHerdt/projectdirectory-selt_2024_team_002</a> (SELT 2024 – Team 002)</p>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
