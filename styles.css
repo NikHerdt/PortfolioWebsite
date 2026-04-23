@@ -505,6 +505,10 @@ h1, h2, h3 {
   line-height: 1.65;
 }
 
+.project-page-content > .project-links {
+  margin-bottom: var(--space-xl);
+}
+
 .project-page-content h2 {
   font-size: 1rem;
   font-weight: 600;
