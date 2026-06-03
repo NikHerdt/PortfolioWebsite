@@ -3,173 +3,476 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <base href="./">
-  <title>Nikhil Herdt | Portfolio</title>
+  <title>Nikhil Herdt | Applied AI Engineer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="site-header">
-    <nav class="nav" aria-label="Main navigation">
-      <a href="#home" class="nav-logo">Home</a>
-      <ul class="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
-        <span></span>
-        <span></span>
-        <span></span>
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="navbar-inner">
+      <a href="#home" class="nav-logo">nh.</a>
+      <div class="nav-links">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span class="toggle-bar"></span>
+        <span class="toggle-bar"></span>
+        <span class="toggle-bar"></span>
       </button>
-    </nav>
-  </header>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-menu" id="mobile-menu">
+    <div class="mobile-menu-links">
+      <a href="#about" class="mobile-nav-link">About</a>
+      <a href="#experience" class="mobile-nav-link">Experience</a>
+      <a href="#projects" class="mobile-nav-link">Projects</a>
+      <a href="#contact" class="mobile-nav-link">Contact</a>
+    </div>
+  </div>
 
   <main>
+    <!-- Hero Section -->
     <section id="home" class="hero">
-      <div class="hero-content">
-        <div class="hero-text">
-          <p class="hero-greeting">Hi, I'm</p>
+      <div class="hero-inner">
+        <div class="hero-text-side">
+          <div class="hero-greeting">// hello world</div>
           <h1 class="hero-name">Nikhil Herdt</h1>
-          <p class="hero-tagline">Graduate Computer Engineering Student</p>
-          <div class="hero-cta">
-            <a href="#projects" class="btn btn-primary">View work</a>
-            <a href="#contact" class="btn btn-secondary">Get in touch</a>
+          <p class="hero-subtitle">
+            Applied AI Engineer. I build real-time vision systems, ship ML-powered products, and take projects from problem framing to production.
+          </p>
+          <div class="hero-buttons">
+            <a href="#experience" class="btn btn-primary">view_experience()</a>
+            <a href="#projects" class="btn btn-secondary">view_projects()</a>
+            <a href="#contact" class="btn btn-secondary">get_in_touch()</a>
           </div>
         </div>
-        <img class="hero-photo" src="assets/2025_10_17_Nikhil_Herdt_002-full copy.jpg" alt="Nikhil Herdt">
+        <div class="hero-visual-side">
+          <div class="photo-container">
+            <img class="hero-photo" src="assets/2025_10_17_Nikhil_Herdt_002-full copy.jpg" alt="Nikhil Herdt">
+          </div>
+        </div>
       </div>
     </section>
 
-    <section id="about" class="about">
-      <div class="container">
-        <h2 class="section-title">About</h2>
+    <!-- About Section -->
+    <section id="about" class="about-section">
+      <div class="section-container">
+        <div class="section-label">// about</div>
         <div class="about-grid">
-          <div class="about-content">
-            <p>I'm a graduate student in Electrical & Computer Engineering at the University of Iowa (B.S. Biomedical Engineering, 2025). I focus on AI, computer vision, and real-time systems, and I like taking projects from problem framing through to deployed products.</p>
-            <p>I co-founded Casmium, where we built an AI-powered analytics platform for youth sports and shipped Velo Tracker, a mobile product that measures baseball throw velocity using on-device computer vision. I also work as a Research Developer at UI Hospitals & Clinics, building LiDAR- and vision-based assistive tech for visually impaired patients.</p>
-            <p>I'm at my best when translating user needs and research constraints into clear system design and implementation, and I'm always digging into new tools and problem domains.</p>
+          <div class="about-bio">
+            <p class="about-lead">
+              I'm an Applied AI Engineer who builds real-time intelligent systems — from on-device computer vision to LLM-powered products. I co-founded <strong>Casmium</strong>, where I architected a full-stack AI platform for youth sports, and I worked as a Research Developer at <strong>UI Hospitals & Clinics</strong>, building LiDAR-based assistive tech for visually impaired patients.
+            </p>
+            <p class="about-body">
+              I'm at my best translating user needs and research constraints into clear system design and shipped products — taking projects end-to-end from problem framing through deployment.
+            </p>
           </div>
-          <div class="about-skills">
-            <h3>Skills & tools</h3>
-            <ul class="skill-tags">
-              <li>AI Programming</li>
-              <li>Agile & Prototyping</li>
-              <li>LLM Integration</li>
-              <li>Technical Strategy</li>
-              <li>Python</li>
-              <li>Swift</li>
-              <li>JavaScript</li>
-              <li>Computer Vision</li>
-              <li>Machine Learning</li>
-              <li>Deep Learning</li>
-              <li>Embedded Systems</li>
-              <li>iOS Development</li>
-              <li>Embedded Systems</li>
-              <li>Cloud / APIs</li>
-              <li>Stakeholder Communication</li>
-              <li>Problem Framing</li>
-              <li>Data Pipelines</li>
-            </ul>
+          <div class="about-meta">
+            <div class="meta-group">
+              <div class="meta-title">Education</div>
+              <div class="meta-content">
+                <strong>M.S. Electrical & Computer Engineering</strong>
+                <span class="meta-sub">University of Iowa</span>
+              </div>
+              <div class="meta-content" style="margin-top: 12px;">
+                <strong>B.S. Biomedical Engineering</strong>
+                <span class="meta-sub">University of Iowa</span>
+              </div>
+            </div>
+            <div class="meta-group">
+              <div class="meta-title">Resume</div>
+              <a href="assets/Nikhil-Herdt-Resume.pdf" class="btn-text" target="_blank" rel="noopener">Download PDF &rarr;</a>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="projects" class="projects">
-      <div class="container">
-        <h2 class="section-title">Projects</h2>
-        <ul class="project-list">
-          <li class="project-card project-card-with-img">
-            <div class="project-info">
-              <h3>Casmium</h3>
-              <p>Next-gen analytics platform for youth sports. Digitized data collection via mobile devices, cloud-based performance analysis, and insights for coaches. Includes Velo Tracker, a standalone mobile product that measures baseball throw velocity using on-device computer vision and a smartphone camera.</p>
-              <div class="project-links">
-                <a href="https://casmium.com" target="_blank" rel="noopener">Website</a>
-              </div>
+    <!-- Skills Section -->
+    <section class="skills-section">
+      <div class="section-container">
+        <div class="skills-grid">
+          <div class="skills-column">
+            <div class="skills-header">&gt; AI & Intelligent Systems</div>
+            <div class="skills-tags">
+              <span class="skill-tag">Computer Vision</span>
+              <span class="skill-tag">Object Detection</span>
+              <span class="skill-tag">Machine Learning</span>
+              <span class="skill-tag">Sensor Fusion</span>
+              <span class="skill-tag">Real-Time Inference</span>
+              <span class="skill-tag">LLM Integration</span>
             </div>
-            <img class="project-card-thumb project-card-thumb-wide" src="assets/Casmium/playstore-feature.png" alt="Casmium">
-          </li>
-          <li class="project-card project-card-with-img">
-            <div class="project-info">
-              <h3>SensoryScape</h3>
-              <p>Research at UI Hospitals & Clinics: AI-driven assistive technology for vision-impaired patients navigating dynamic spaces. LiDAR and computer vision feed real-time audio and haptic guidance via iPhone, Apple Watch, AirPods, and embedded hardware.</p>
-              <div class="project-links">
-                <a href="sensoryscape.html">View project</a>
-                <a href="assets/SensoryScape/Final_Masters_Thesis.pdf" target="_blank" rel="noopener">Thesis (PDF)</a>
-              </div>
+          </div>
+          <div class="skills-column">
+            <div class="skills-header">&gt; Systems & Software</div>
+            <div class="skills-tags">
+              <span class="skill-tag">iOS Development</span>
+              <span class="skill-tag">Embedded Systems</span>
+              <span class="skill-tag">Cloud Services</span>
+              <span class="skill-tag">API Design</span>
+              <span class="skill-tag">Real-Time & Distributed Systems</span>
             </div>
-            <img class="project-card-thumb project-card-thumb-contain" src="assets/SensoryScape/raysScreenshot.PNG" alt="SensoryScape">
-          </li>
-          <li class="project-card project-card-with-img">
-            <div class="project-info">
-              <h3>Shards of the Grids</h3>
-              <p>Large team project for Software Engineering Languages and Tools (SELT): a multiplayer, grid-based adventure game built with Ruby on Rails. Emphasized Agile workflows, sprint planning, and collaborative development across a full application lifecycle.</p>
-              <div class="project-links">
-                <a href="shards-of-the-grids.html">View project</a>
-                <a href="https://github.com/NikHerdt/projectdirectory-selt_2024_team_002" target="_blank" rel="noopener">Source</a>
-              </div>
+          </div>
+          <div class="skills-column">
+            <div class="skills-header">&gt; Data & Analytics</div>
+            <div class="skills-tags">
+              <span class="skill-tag">Predictive Modeling</span>
+              <span class="skill-tag">Data Pipelines</span>
+              <span class="skill-tag">Dashboard & Visualization</span>
+              <span class="skill-tag">Model Deployment</span>
             </div>
-            <img class="project-card-thumb" src="assets/SELT/Screenshot%202026-03-02%20at%202.06.59%E2%80%AFPM.png" alt="Shards of the Grids">
-          </li>
-          <li class="project-card project-card-with-img">
-            <div class="project-info">
-              <h3>BikeBuddy</h3>
-              <p>Senior Design project combining Raspberry Pi, real-time computer vision, and LLM-powered analysis to improve biking safety for children. Onboard cameras and detection models identify nearby hazards and deliver timely alerts and explanations to the rider.</p>
-              <div class="project-links">
-                <a href="bikebuddy.html">View project</a>
-                <a href="https://github.com/adervesh03/BikeBuddy" target="_blank" rel="noopener">Source</a>
-              </div>
+          </div>
+          <div class="skills-column">
+            <div class="skills-header">&gt; Product & Leadership</div>
+            <div class="skills-tags">
+              <span class="skill-tag">Problem Framing</span>
+              <span class="skill-tag">Technical Strategy</span>
+              <span class="skill-tag">System Ownership</span>
+              <span class="skill-tag">Stakeholder Communication</span>
+              <span class="skill-tag">Agile & Prototyping</span>
             </div>
-            <img class="project-card-thumb" src="assets/SeniorDesign/DeviceOnBike.jpg" alt="BikeBuddy">
-          </li>
-          <li class="project-card project-card-with-img">
-            <div class="project-info">
-              <h3>Wearable Poker Assistant</h3>
-              <p>Wearable AI system built with Raspberry Pi, camera-based object detection, and an LLM backend to teach new poker players, with real-time strategy guidance and explanations delivered through a mobile app.</p>
-              <div class="project-links">
-                <a href="wearable-poker-assistant.html">View project</a>
-                <a href="https://github.com/orgs/IoTSpring2025/repositories" target="_blank" rel="noopener">Source</a>
-              </div>
-            </div>
-            <img class="project-card-thumb" src="assets/PokerGlasses/Picture1.jpg" alt="Wearable Poker Assistant">
-          </li>
-          <li class="project-card project-card-with-img">
-            <div class="project-info">
-              <h3>Ultrasound Imaging Denoising AI</h3>
-              <p>Deep learning model trained to reduce noise in ultrasound images from machine or patient variability, improving diagnostic clarity while preserving critical biological structures.</p>
-              <div class="project-links">
-                <a href="ultrasound-imaging-denoising.html">View project</a>
-                <a href="https://github.com/NikHerdt/ImageResolutionEnhancement" target="_blank" rel="noopener">Source</a>
-              </div>
-            </div>
-            <img class="project-card-thumb" src="assets/Ultrasound/Picture1.png" alt="Ultrasound Imaging Denoising AI">
-          </li>
-        </ul>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section id="contact" class="contact">
-      <div class="container">
-        <h2 class="section-title">Contact</h2>
-        <p class="contact-intro">I'm open to new opportunities and conversations. Say hello.</p>
-        <ul class="contact-links">
-          <li><a href="mailto:herdtnikhil@gmail.com">herdtnikhil@gmail.com</a></li>
-          <li><a href="tel:+14077731272">(407) 773-1272</a></li>
-          <li><a href="https://linkedin.com/in/nikhil-herdt" target="_blank" rel="noopener">LinkedIn</a></li>
-          <li><a href="https://github.com/nikhilherdt" target="_blank" rel="noopener">GitHub</a></li>
-        </ul>
+    <!-- Experience Section -->
+    <section id="experience" class="experience-section">
+      <div class="section-container">
+        <div class="section-label">// experience</div>
+        <h2 class="section-title">Work History</h2>
+        
+        <div class="experience-accordion">
+          <!-- Item 1 (Initially Expanded) -->
+          <div class="accordion-item expanded" data-project="casmium">
+            <div class="accordion-trigger">
+              <div class="accordion-header-left">
+                <h3 class="role-title">Co-Founder</h3>
+                <span class="company-name">@ Casmium, LLC</span>
+                <span class="role-period">08/2020 — Present</span>
+              </div>
+              <span class="accordion-icon">+</span>
+            </div>
+            <div class="accordion-content">
+              <p class="role-summary">
+                Founded and built an AI-powered analytics platform that digitized youth sports data collection, analyzed performance in the cloud, and delivered actionable coaching insights.
+              </p>
+              <ul class="role-bullets">
+                <li>Architected a full-stack AI platform spanning iOS apps, cloud services, and web tooling across multiple products.</li>
+                <li>Led development of Velo Tracker — on-device computer vision for real-time baseball throw velocity measurement.</li>
+                <li>Designed scalable cloud backends (Google Cloud) for data ingestion, processing, and analytics.</li>
+                <li>Served as technical decision-maker, translating user needs into engineering trade-offs and system designs.</li>
+              </ul>
+              <button class="btn-text view-project-btn" data-project="casmium">View Project Details &rarr;</button>
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="accordion-item" data-project="sensoryscape">
+            <div class="accordion-trigger">
+              <div class="accordion-header-left">
+                <h3 class="role-title">Research Developer</h3>
+                <span class="company-name">@ UI Hospitals & Clinics</span>
+                <span class="role-period">05/2023 — 05/2026</span>
+              </div>
+              <span class="accordion-icon">+</span>
+            </div>
+            <div class="accordion-content">
+              <p class="role-summary">
+                Developed AI-driven assistive technology for vision-impaired patients navigating dynamic spaces, delivering real-time guidance via consumer devices.
+              </p>
+              <ul class="role-bullets">
+                <li>Built a LiDAR- and computer-vision–based navigation system converting spatial data into real-time audio and haptic feedback.</li>
+                <li>Integrated iPhone, Apple Watch, AirPods, Arduino, and Raspberry Pi into a single real-time system.</li>
+                <li>Applied sensor fusion to improve obstacle detection in dynamic indoor environments.</li>
+                <li>Worked directly with clinicians to translate patient safety constraints into system requirements.</li>
+              </ul>
+              <button class="btn-text view-project-btn" data-project="sensoryscape">View Project Details &rarr;</button>
+            </div>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="accordion-item">
+            <div class="accordion-trigger">
+              <div class="accordion-header-left">
+                <h3 class="role-title">Business Intelligence Intern</h3>
+                <span class="company-name">@ MNX Global Logistics</span>
+                <span class="role-period">02/2022 — 06/2022</span>
+              </div>
+              <span class="accordion-icon">+</span>
+            </div>
+            <div class="accordion-content">
+              <p class="role-summary">
+                Applied predictive modeling to improve operational planning in enterprise logistics.
+              </p>
+              <ul class="role-bullets">
+                <li>Built forecasting models to predict shipment volumes, enabling proactive capacity planning.</li>
+                <li>Integrated model outputs into Power BI dashboards for operations and leadership teams.</li>
+                <li>Deployed models compatible with existing enterprise data pipelines and workflows.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section">
+      <div class="section-container">
+        <div class="section-label">// projects</div>
+        <h2 class="section-title">Projects</h2>
+        
+        <div class="projects-bento">
+          <!-- Project 1: Casmium (Large) -->
+          <div class="bento-card span-2" data-project="casmium" style="--project-color: #3b82f6;">
+            <div class="card-cover-wrapper cover-mockup">
+              <img class="card-cover" src="assets/Casmium/playstore-feature.png" alt="Casmium cover">
+              <div class="card-hover-bar"></div>
+            </div>
+            <div class="card-info">
+              <div class="card-title-row">
+                <span class="card-dot"></span>
+                <h3 class="card-title">Casmium</h3>
+              </div>
+              <p class="card-desc">Full-stack AI platform for youth sports — mobile data collection, cloud analytics, and Velo Tracker for on-device throw velocity measurement via computer vision.</p>
+              <div class="card-tags">
+                <span class="card-tag">Computer Vision</span>
+                <span class="card-tag">iOS</span>
+                <span class="card-tag">Cloud</span>
+                <span class="card-tag">Startup</span>
+              </div>
+              <div class="card-action">View details &rarr;</div>
+            </div>
+          </div>
+
+          <!-- Project 2: SensoryScape (Large) -->
+          <div class="bento-card span-2" data-project="sensoryscape" style="--project-color: #8b5cf6;">
+            <div class="card-cover-wrapper cover-mockup">
+              <img class="card-cover" src="assets/SensoryScape/raysScreenshot.PNG" alt="SensoryScape cover">
+              <div class="card-hover-bar"></div>
+            </div>
+            <div class="card-info">
+              <div class="card-title-row">
+                <span class="card-dot"></span>
+                <h3 class="card-title">SensoryScape</h3>
+              </div>
+              <p class="card-desc">LiDAR- and vision-based assistive navigation for visually impaired patients. Real-time spatial perception converted to audio and haptic feedback across consumer and embedded hardware.</p>
+              <div class="card-tags">
+                <span class="card-tag">LiDAR</span>
+                <span class="card-tag">Sensor Fusion</span>
+                <span class="card-tag">Accessibility</span>
+                <span class="card-tag">Swift</span>
+              </div>
+              <div class="card-action">View details &rarr;</div>
+            </div>
+          </div>
+
+          <!-- Project 3: BikeBuddy -->
+          <div class="bento-card" data-project="bikebuddy" style="--project-color: #22c55e;">
+            <div class="card-cover-wrapper cover-full">
+              <img class="card-cover" src="assets/SeniorDesign/DeviceOnBike.jpg" alt="BikeBuddy cover">
+              <div class="card-hover-bar"></div>
+            </div>
+            <div class="card-info">
+              <div class="card-title-row">
+                <span class="card-dot"></span>
+                <h3 class="card-title">AI Cycling Safety</h3>
+              </div>
+              <div class="card-tags">
+                <span class="card-tag">Raspberry Pi</span>
+                <span class="card-tag">Object Detection</span>
+              </div>
+              <div class="card-action">View details &rarr;</div>
+            </div>
+          </div>
+
+          <!-- Project 4: Poker -->
+          <div class="bento-card" data-project="poker" style="--project-color: #f59e0b;">
+            <div class="card-cover-wrapper cover-full">
+              <img class="card-cover" src="assets/PokerGlasses/Picture1.jpg" alt="Wearable Poker Assistant cover">
+              <div class="card-hover-bar"></div>
+            </div>
+            <div class="card-info">
+              <div class="card-title-row">
+                <span class="card-dot"></span>
+                <h3 class="card-title">Wearable Poker Assistant</h3>
+              </div>
+              <div class="card-tags">
+                <span class="card-tag">Wearable</span>
+                <span class="card-tag">Object Detection</span>
+              </div>
+              <div class="card-action">View details &rarr;</div>
+            </div>
+          </div>
+
+          <!-- Project 5: Ultrasound -->
+          <div class="bento-card" data-project="ultrasound" style="--project-color: #06b6d4;">
+            <div class="card-cover-wrapper cover-mockup">
+              <img class="card-cover" src="assets/Ultrasound/Picture1.png" alt="Ultrasound cover">
+              <div class="card-hover-bar"></div>
+            </div>
+            <div class="card-info">
+              <div class="card-title-row">
+                <span class="card-dot"></span>
+                <h3 class="card-title">Ultrasound Denoising AI</h3>
+              </div>
+              <div class="card-tags">
+                <span class="card-tag">Deep Learning</span>
+                <span class="card-tag">Medical Imaging</span>
+              </div>
+              <div class="card-action">View details &rarr;</div>
+            </div>
+          </div>
+
+          <!-- Project 6: Shards -->
+          <div class="bento-card" data-project="shards" style="--project-color: #ef4444;">
+            <div class="card-cover-wrapper cover-mockup">
+              <img class="card-cover" src="assets/SELT/Screenshot 2026-03-02 at 2.06.59 PM.png" alt="Shards cover">
+              <div class="card-hover-bar"></div>
+            </div>
+            <div class="card-info">
+              <div class="card-title-row">
+                <span class="card-dot"></span>
+                <h3 class="card-title">Shards of the Grids</h3>
+              </div>
+              <div class="card-tags">
+                <span class="card-tag">Ruby on Rails</span>
+                <span class="card-tag">Agile</span>
+              </div>
+              <div class="card-action">View details &rarr;</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+      <div class="section-container">
+        <div class="section-label">// contact</div>
+        <h2 class="contact-title">Let's connect</h2>
+        <p class="contact-subtitle">
+          I'm open to new opportunities, research collaborations, and interesting conversations.
+        </p>
+        <div class="contact-links">
+          <a href="mailto:herdtnikhil@gmail.com" class="contact-link-card">
+            <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect width="20" height="16" x="2" y="4" rx="2"/>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+            </svg>
+            herdtnikhil@gmail.com
+          </a>
+          <a href="https://linkedin.com/in/nikhil-herdt" class="contact-link-card" target="_blank" rel="noopener">
+            <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+              <rect width="4" height="12" x="2" y="9"/>
+              <circle cx="4" cy="4" r="2"/>
+            </svg>
+            LinkedIn
+          </a>
+          <a href="https://github.com/nikhilherdt" class="contact-link-card" target="_blank" rel="noopener">
+            <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/>
+              <path d="M9 18c-4.51 2-5-2-7-2"/>
+            </svg>
+            GitHub
+          </a>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <p>&copy; <span id="year"></span> Nikhil Herdt. All rights reserved.</p>
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="footer-copy">&copy; 2026 Nikhil Herdt</span>
+      <span class="footer-note">Built with care</span>
     </div>
   </footer>
+
+  <!-- Project Detail Slide-out Overlay -->
+  <div id="project-detail-overlay" class="project-detail-overlay" aria-hidden="true">
+    <div class="overlay-backdrop" id="overlay-backdrop"></div>
+    <div class="overlay-panel" role="dialog" aria-modal="true" aria-labelledby="overlay-title">
+      <!-- Sticky Header -->
+      <div class="overlay-header">
+        <div class="overlay-badge">
+          <span class="overlay-dot" id="overlay-badge-dot"></span>
+          <span class="overlay-id" id="overlay-badge-id">CASMIUM</span>
+        </div>
+        <button class="overlay-close" id="overlay-close" aria-label="Close panel">&times;</button>
+      </div>
+
+      <!-- Hero Media Container -->
+      <div class="overlay-hero" id="overlay-hero">
+        <!-- Media (Image or Video) dynamically inserted -->
+      </div>
+
+      <!-- Content Body -->
+      <div class="overlay-body">
+        <h1 class="overlay-title" id="overlay-title">Project Title</h1>
+        <p class="overlay-summary" id="overlay-summary">Project summary goes here.</p>
+
+        <!-- Meta Row -->
+        <div class="overlay-meta">
+          <div class="meta-item">
+            <div class="meta-label">Role</div>
+            <div class="meta-value" id="overlay-role">Co-Founder & Lead Engineer</div>
+          </div>
+          <div class="meta-item">
+            <div class="meta-label">Timeline</div>
+            <div class="meta-value" id="overlay-timeline">2023 — Present</div>
+          </div>
+        </div>
+
+        <!-- Dynamic Sections -->
+        <div class="overlay-sections" id="overlay-sections">
+          <!-- Dynamic sections like Problem, Solution, Role -->
+        </div>
+
+        <!-- Key Features -->
+        <div class="overlay-features-section" id="overlay-features-section">
+          <h3 class="overlay-section-heading">Key Features</h3>
+          <ul class="overlay-features-list" id="overlay-features">
+            <!-- Dynamic bullet points -->
+          </ul>
+        </div>
+
+        <!-- Gallery -->
+        <div class="overlay-gallery-section" id="overlay-gallery-section">
+          <h3 class="overlay-section-heading">Gallery</h3>
+          <div class="overlay-gallery" id="overlay-gallery">
+            <!-- Dynamic gallery items -->
+          </div>
+        </div>
+
+        <!-- Links -->
+        <div class="overlay-links-section" id="overlay-links-section">
+          <!-- Dynamic links like Website, Source -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightbox Modal for Media Zoom -->
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+    <button class="lightbox-close" id="lightbox-close" aria-label="Close lightbox">&times;</button>
+    <button class="lightbox-prev" id="lightbox-prev" aria-label="Previous image">&#10094;</button>
+    <div class="lightbox-content" id="lightbox-content">
+      <!-- Media dynamically inserted -->
+    </div>
+    <button class="lightbox-next" id="lightbox-next" aria-label="Next image">&#10095;</button>
+    <div class="lightbox-caption" id="lightbox-caption">Caption</div>
+  </div>
 
   <script src="script.js"></script>
 </body>
