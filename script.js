@@ -43,7 +43,10 @@
       title: 'SensoryScape',
       desc: 'LiDAR- and vision-based assistive navigation for visually impaired patients. Real-time spatial perception converted to audio and haptic feedback across consumer and embedded hardware.',
       tags: ['LiDAR', 'Sensor Fusion', 'Accessibility', 'Swift'],
-      links: [{ label: 'Thesis (PDF)', url: 'assets/SensoryScape/Final_Masters_Thesis.pdf' }],
+      links: [
+        { label: 'Published Paper', url: 'https://doi.org/10.1038/s41598-026-73419-5' },
+        { label: 'Thesis', url: 'https://doi.org/10.25820/etd.008377' }
+      ],
       color: '#8b5cf6',
       coverImage: 'assets/SensoryScape/raysScreenshot.PNG',
       role: 'Research Developer',
@@ -67,7 +70,7 @@
         'LiDAR point cloud processing at 30fps on-device',
         'Multi-modal feedback via AirPods + Apple Watch haptics',
         'Tested with visually impaired patients at UI Hospitals',
-        'Published as Master\'s thesis'
+        'Published in Scientific Reports and as a Master\'s thesis'
       ],
       gallery: [
         { type: 'video', src: 'assets/SensoryScape/screenRecording.mp4', alt: 'SensoryScape screen recording' },

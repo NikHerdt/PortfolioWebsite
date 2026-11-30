@@ -555,6 +555,12 @@ a {
   color: var(--accent);
 }
 
+.role-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+}
+
 /* Projects Section */
 .projects-section {
   padding: 120px 0;
